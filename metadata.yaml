@@ -1,6 +1,15 @@
 name: astrbot_plugin_xiang_chicken
 display_name: 小祥找鸡
-desc: 引用图片进行识图并提取社交账号，支持X与Kemono反查及看图功能。
+short_desc: 引用图片识别 X 账号，支持原博主核对、Kemono 反查与 FxTwitter 看图。
+desc: 基于 AstrBot 与 SerpApi (Google Lens) 的识图找人插件。支持多候选原帖核对、RT 原推兜底、Kemono 反查和 FxTwitter 看图。
+version: v1.0.2
 author: 蓝色健达奇趣蛋
-version: v1.0.1
 repo: https://github.com/Maledog91/astrbot_plugin_xiang_chicken
+support_platforms:
+  - aiocqhttp
+tags:
+  - 图片识别
+  - 社交账号
+  - 推特
+  - Kemono
+  - 看图
